@@ -59,6 +59,8 @@ Lệnh firebase init sẽ hướng dẫn bạn cách thiết lập thư mục d�
 - **Configure as a single-page app (rewrite all urls to /index.html)?** Yes
 - **Set up automatic builds and deploys with GitHub?** No
 
+>**Note:**
+>
 >What do you want to use as your public directory?: ở đây yêu cầu chọn folder để render trang web . Với mặc định sẽ là thư mục tên là public nhưng chúng ta đã chạy npm build và tạo ra được thư mục build nên chọn file build.
 >
 >Configure as a single-page app (rewrite all urls to /index.html)?: có cấu hình ứng dụng như một single-page app không ? chúng ta sẽ chọn YES như vậy web sẽ chạy vào index.html . Nếu chọn NO họ sẽ tự tạo ra 1 file build và bên trong chứa file 404.html và index.html.
