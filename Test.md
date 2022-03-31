@@ -19,7 +19,9 @@ REACT_APP_FIREBASE_MEASUREMENT_ID=
 
 Sau đó ta sử dụng lệnh tại thư mục ứng dụng để build code của ứng dụng.
 
->npm build
+```cli
+npm build
+```
 
 ## Cài đặt Firebase CLI
 
@@ -29,19 +31,25 @@ Bạn có thể cài đặt Firebase CLI cho Windows bằng sử dụng npm (Tr�
 
 2. Cài đặt Firebase CLI qua npm bằng cách chạy lệnh sau:
 
->npm install -g firebase-tools
+```cli
+npm install -g firebase-tools
+```
 
 ## Đăng nhập và kiểm tra Firebase CLI
 
 Sau khi cài đặt CLI, bạn phải xác thực. Sau đó, bạn có thể đăng nhập vào Firebase bằng tài khoản Google của bạn bằng cách chạy lệnh sau:
 
->firebase login
+```cli
+firebase login
+```
 
 ## Khởi tạo dự án Firebase
 
 Để khởi tạo một dự án Firebase mới, hãy chạy lệnh sau từ trong thư mục ứng dụng của bạn:
 
->firebase init
+```cli
+firebase init
+````
 
 Lệnh firebase init sẽ hướng dẫn bạn cách thiết lập thư mục dự án và một số sản phẩm Firebase. Trong quá trình khởi tạo dự án, Firebase CLI yêu cầu bạn hoàn thành các tác vụ sau:
 
@@ -65,6 +73,8 @@ Sau đó firebase sẽ tạo cho chúng ta 2 file là .firebaserc và firebase.j
 
 Để triển khai một dự án Firebase, hãy chạy lệnh sau từ thư mục dự án của bạn:
 
->firebase deploy
+```cli
+firebase deploy
+```
 
 Sau đó chúng ta sẽ được trả lại Hosting URL. Deploy thành công.
